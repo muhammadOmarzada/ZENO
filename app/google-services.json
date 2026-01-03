@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "369214612438",
+    "firebase_url": "https://zeno-34f63-default-rtdb.firebaseio.com",
+    "project_id": "zeno-34f63",
+    "storage_bucket": "zeno-34f63.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:369214612438:android:256843d6f6d68a0820fa77",
+        "android_client_info": {
+          "package_name": "com.example.zeno"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "369214612438-85dt632b0el2c2e3p8250bkonedd8oo7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.zeno",
+            "certificate_hash": "0909032ea433c643305292ed9047b1ffcb95700e"
+          }
+        },
+        {
+          "client_id": "369214612438-bcl2i2ljviivm2pebaoslv63ak8oat80.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcvuBBLJxYKdZzEU_tEhsfwcJwpfmot_s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "369214612438-bcl2i2ljviivm2pebaoslv63ak8oat80.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
